@@ -248,7 +248,7 @@ Badminton_Heatmap/
 ## 12. Authors — Thành viên thực hiện
 
 **Trường Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh (HCMUTE)**  
-**Khoa Cơ khí Chế tạo máy — Bộ môn Cơ điện tử**  
+**Khoa Cơ khí — Bộ môn Cơ điện tử**  
 **Môn học:** Nhập môn Trí tuệ Nhân tạo • **GVHD:** TS. Bùi Hà Đức
 
 | STT | Họ và tên sinh viên | MSSV | Vai trò chính |
