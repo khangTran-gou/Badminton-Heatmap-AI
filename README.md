@@ -130,7 +130,7 @@ All project resources are available on Google Drive.
 | **Tốc độ suy luận đơn khung (100% CPU)** | **66,8 FPS** (`14,98 ms/khung`, 0% GPU) | Vượt **2,78×** chuẩn 24 FPS |
 | **Trận 1 — Lee Zii Jia vs J. Christie (10 phút)** | Phát hiện **99,8%** • Tốc độ toàn tuyến **55,6 FPS** | Tràn lưới giảm `46,4% → 1,2%` *(−97,5%)* |
 | **Trận 2 — V. Axelsen vs Lee Zii Jia (10 phút)** | Phát hiện **99,2%** • Tốc độ toàn tuyến **42,6 FPS** | Tràn lưới giảm `48,2% → 0,7%` *(−98,5%)* |
-| **Ứng dụng Desktop trực tiếp + Ghi MP4** | Khóa nhịp ổn định **~24,3 FPS** (tốc độ thực 1:1) | CPU mát, không giật, không tua nhanh |
+| **Ứng dụng Desktop trực tiếp + Ghi MP4** | Khóa nhịp ổn định **~24,3 FPS** (tốc độ thực 1:1) | Không giật, không tua nhanh |
 
 ### Minh họa trực quan kết quả
 
