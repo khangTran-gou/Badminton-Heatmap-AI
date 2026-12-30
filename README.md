@@ -94,48 +94,18 @@ flowchart LR
 2. Đảm bảo máy đã cài **Python 3.10 – 3.13** *(khi cài nhớ tick chọn **"Add python.exe to PATH"**)*.
 3. **Nhấp đúp vào tệp `CHAY_UNG_DUNG.bat`** — kịch bản sẽ tự tạo `.venv`, tự cài PyTorch bản CPU nhẹ (~200 MB) cùng toàn bộ thư viện trong `requirements.txt` rồi tự mở ứng dụng.
 
-### Cách 2: Cài đặt thủ công qua Terminal
-```bash
-# 1. Clone repository
-git clone <LINK_GITHUB_CUA_NHOM>
-cd Badminton_Heatmap
-
-# 2. Tạo và kích hoạt môi trường ảo
-python -m venv .venv
-# Windows PowerShell:
-.\.venv\Scripts\Activate.ps1
-
-# 3. Cài PyTorch bản CPU nhẹ (~200 MB) và các thư viện cần thiết
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-pip install -r requirements.txt
-```
-
 ---
 
 ## 6. Usage — Hướng dẫn sử dụng
 
 ### Chạy Ứng dụng Desktop (Khuyên dùng)
-- Nhấp đúp **`CHAY_UNG_DUNG.bat`** *(hoặc mở thư mục bằng **VS Code** rồi bấm **`F5`**)*, hoặc chạy lệnh:
-```bash
-python app.py
-```
+- Nhấp đúp **`CHAY_UNG_DUNG.bat`** *(hoặc mở thư mục bằng **VS Code** rồi bấm **`F5`**)*, hoặc chạy lệnh: python app.py
 - **Thao tác trong ứng dụng:**
   1. Chọn **Mẫu nhanh 30s** có sẵn, bấm **Browse** chọn video trận cầu lông bất kỳ, hoặc chuyển tab **Link YouTube / URL** dán link trận đấu.
   2. Chương trình tự nhận 4 góc sân (nếu gặp góc quay lạ, bấm **Chấm 4 góc sân** để chọn 4 góc.
   3. Bật/tắt công tắc **Ghi lại video quá trình chạy (.mp4)** rồi bấm **BẮT ĐẦU PHÂN TÍCH (FULL CPU)**.
   4. Kết quả ảnh **Heatmap 300 DPI (`.png`)** và video (`.mp4`) tự động lưu trong thư mục `results/app_exports/`.
 
-### Chạy bằng dòng lệnh (CLI — Tái lập thí nghiệm 10 phút)
-```bash
-# 1. Hiệu chuẩn 4 góc sân chuẩn BWF
-python src/03_calibrate_court.py --video videos/validation/self_match_003.mp4
-
-# 2. Chạy theo dõi toàn thân 10 phút @ 100% Full CPU
-python src/04_track_and_project.py --video videos/validation/self_match_003.mp4 --calib results/calibration/self_match_003_calibration.json --target-fps 24 --max-minutes 10
-
-# 3. Xuất Heatmap 300 DPI nửa sân gần camera
-python src/05_generate_heatmaps.py --npz results/tracking/self_match_003_heatmaps_raw.npz --csv results/tracking/self_match_003_trajectories.csv --stats results/tracking/self_match_003_stats.json
-```
 
 ## Project Resources
 
