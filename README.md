@@ -11,7 +11,7 @@
 [![Compliance](https://img.shields.io/badge/Runtime-0%25%20YOLO%20%7C%200%25%20MediaPipe-0F172A)](#1-project-overview--giới-thiệu-dự-án)
 
 **Đồ án Cuối kỳ — Môn Nhập môn Trí tuệ Nhân tạo (HCMUTE)**  
-*Khoa Cơ khí Chế tạo máy • Bộ môn Cơ điện tử • GVHD: TS. Bùi Hà Đức*
+*Khoa Cơ khí • Bộ môn Cơ điện tử • GVHD: TS. Bùi Hà Đức*
 
 [Giới thiệu](#1-project-overview--giới-thiệu-dự-án) •
 [Tính năng](#2-features--các-chức-năng) •
