@@ -1,0 +1,16 @@
+# Core runtime dependencies (100% Full CPU, Zero YOLO / Zero MediaPipe)
+# Note: CHAY_UNG_DUNG.bat installs CPU-only PyTorch automatically (~200 MB) before these packages.
+torch>=2.6.0
+torchvision>=0.21.0
+opencv-python>=4.10.0
+numpy>=2.0.0
+pandas>=2.2.0
+scipy>=1.14.0
+matplotlib>=3.9.0
+pyyaml>=6.0
+tqdm>=4.66.0
+reportlab>=4.2.0
+pypdf>=5.0.0
+pillow>=10.0.0
+customtkinter>=5.2.0
+yt-dlp>=2025.1.0

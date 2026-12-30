@@ -1,0 +1,88 @@
+{
+  "match_name": "sample_match_30s",
+  "method": "manual_refined",
+  "video_meta": {
+    "video": "d:\\Badminton_Heatmap\\videos\\sample_match_30s.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "total_frames": 900,
+    "duration_sec": 30.0,
+    "median_frames_used": 25,
+    "green_score_median": 0.5228739330947136
+  },
+  "corners_px": [
+    [
+      323.8900146484375,
+      384.0
+    ],
+    [
+      856.0499877929688,
+      384.0
+    ],
+    [
+      1003.2000122070312,
+      703.72998046875
+    ],
+    [
+      177.1300048828125,
+      703.72998046875
+    ]
+  ],
+  "corners_world_m": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      6.1,
+      0.0
+    ],
+    [
+      6.1,
+      13.4
+    ],
+    [
+      0.0,
+      13.4
+    ]
+  ],
+  "H_img_to_world": [
+    [
+      0.034045863364454566,
+      0.015627471757640985,
+      -17.02806433876602
+    ],
+    [
+      1.087412276044527e-17,
+      0.19322922086883046,
+      -74.20002081363089
+    ],
+    [
+      1.1480911359645127e-18,
+      0.005130569508608709,
+      0.9999999999999999
+    ]
+  ],
+  "H_world_to_img": [
+    [
+      29.372143960492,
+      -5.27091459204334,
+      109.04878469026892
+    ],
+    [
+      -4.916318849136908e-15,
+      1.7424104536944256,
+      129.28689193001435
+    ],
+    [
+      -8.498382543334385e-18,
+      -0.00893955794520568,
+      0.33668461440107905
+    ]
+  ],
+  "median_court_path": "D:\\Badminton_Heatmap\\results\\calibration\\sample_match_30s_median_court.jpg",
+  "ref_thumb_path": "D:\\Badminton_Heatmap\\results\\calibration\\sample_match_30s_ref_thumb.png",
+  "overlay_path": "D:\\Badminton_Heatmap\\results\\calibration\\sample_match_30s_corners_overlay.jpg",
+  "warped_path": "D:\\Badminton_Heatmap\\results\\calibration\\sample_match_30s_warped_topdown.jpg"
+}

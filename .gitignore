@@ -1,0 +1,29 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pip_cache/
+
+# Raw large video inputs & intermediate datasets (keep trained weights, demo video, and results)
+videos/train/
+videos/validation/
+videos/test/
+videos/downloads/
+datasets/
+annotations/
+Badminton-hit-detection-master.zip
+*.zip
+*.pt
+*.pth
+!models/badminton_mobileunet_best.pth
+
+# Ultralytics raw training runs (key plots are copied to results/)
+runs/
+
+# OS, IDE & local agent skills
+.agents/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

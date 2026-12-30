@@ -1,0 +1,55 @@
+{
+  "match_name": "self_match_003",
+  "title_label": "Lee Zii Jia vs J. Christie (Denmark Open)",
+  "court_mode": "near_half_court",
+  "tracking_stats": {
+    "match_name": "self_match_003",
+    "court_mode": "near_half_court (VĐV gần camera nhất: 6.10 m × 6.70 m)",
+    "model": "MobileV3Small-UNet (Pure PyTorch, FULL CPU, Zero YOLO / Zero MediaPipe)",
+    "device": "CPU (100% Full CPU)",
+    "cpu_cores": 16,
+    "video": "videos\\validation\\self_match_003.mp4",
+    "fps": 24.0,
+    "source_video_fps": 29.999984504140237,
+    "vid_stride": 1,
+    "analyzed_duration_sec": 600.0,
+    "sampled_frames": 14400,
+    "main_court_frames": 14370,
+    "skipped_non_court_frames": 30,
+    "near_detections": 14341,
+    "elapsed_sec": 258.96,
+    "processing_fps": 55.61,
+    "algorithm_cpu_fps": 67.95,
+    "main_court_algo_fps": 67.81,
+    "near_detection_rate_pct": 99.8,
+    "raw_body_out_of_court_px_ratio": 0.4641,
+    "weighted_body_out_of_court_weight_ratio": 0.0116,
+    "foot_out_of_court_ratio": 0.0089,
+    "mean_mask_foot_vs_bbox_diff_m": 0.3179,
+    "p95_mask_foot_vs_bbox_diff_m": 0.5684
+  },
+  "tactical_metrics": {
+    "near": {
+      "detections": 14341,
+      "active_play_sec": 594.2,
+      "total_distance_m": 946.2,
+      "avg_speed_ms": 1.59,
+      "mean_x_m": 2.79,
+      "mean_y_m": 10.79,
+      "mean_dist_from_net_m": 4.09,
+      "covered_area_m2": 21.25,
+      "singles_half_coverage_pct": 61.2,
+      "zone_front_pct": 1.5,
+      "zone_mid_pct": 71.3,
+      "zone_back_pct": 27.2,
+      "zone_left_pct": 27.2,
+      "zone_center_pct": 62.8,
+      "zone_right_pct": 10.0
+    }
+  },
+  "figures": {
+    "main_heatmap": "D:\\Badminton_Heatmap\\results\\heatmaps\\self_match_003_heatmap_main.png",
+    "ablation_heatmap": "D:\\Badminton_Heatmap\\results\\heatmaps\\self_match_003_heatmap_ablation.png",
+    "zone_stats": "D:\\Badminton_Heatmap\\results\\heatmaps\\self_match_003_zone_stats.png"
+  }
+}
