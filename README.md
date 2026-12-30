@@ -107,7 +107,7 @@ flowchart LR
   4. Kết quả ảnh **Heatmap 300 DPI (`.png`)** và video (`.mp4`) tự động lưu trong thư mục `results/app_exports/`.
 
 
-## Project Resources
+## 7. Project Resources
 
 All project resources are available on Google Drive.
 
@@ -119,34 +119,8 @@ All project resources are available on Google Drive.
 
 **Google Drive:** [Access All Project Resources](https://drive.google.com/drive/folders/1_uP_awU573FQoTT2tQ8QAJEtw8McyBD-?usp=sharing)
 
----
 
-## 7. Model Download — Link tải model
-
-Mô hình đã huấn luyện rất gọn nhẹ (**4,09 MB**) nên được lưu trực tiếp ngay trong repository (không cần tải ngoài hay Git LFS):
-
-- **Trọng số PyTorch:** [`models/badminton_mobileunet_best.pth`](models/badminton_mobileunet_best.pth) (`4,09 MB`)
-- **Kiến trúc:** `MobileV3Small-UNet` (`0,984M` tham số, đầu vào `320 × 192` tỷ lệ 16:9, thuần PyTorch)
-- **Huấn luyện:** 40 epoch trên 100% CPU (~30,4 phút), hàm mất mát `BCEWithLogits (pos_weight = 4.0) + Soft Dice`, lưu trọng số tốt nhất tại **epoch 24** trên bộ dữ liệu **1.389 ảnh / 2.748 mặt nạ toàn thân** tách độc lập theo từng trận đấu.
-
----
-
-## 8. Demo Video — Link xem video
-
-- **Video Demo trong repository (< 2 phút, 1280×720, 24 FPS, H.264):** [`videos/demo/badminton_heatmap_demo.mp4`](videos/demo/badminton_heatmap_demo.mp4) (`68 giây`, `9,11 MB`)
-- **Video mẫu ngắn test nhanh ứng dụng:** [`videos/sample_match_30s.mp4`](videos/sample_match_30s.mp4) (`30 giây`, `2,01 MB`)
-- **Link xem trực tuyến (Google Drive / YouTube):** *[Cập nhật link Drive/YouTube tại đây]*
-
----
-
-## 9. Project Report — Link báo cáo
-
-Báo cáo cuối kỳ (≤ 10 trang, chuẩn mẫu HCMUTE) được nhóm nộp riêng kèm đồ án:
-- **Link xem / tải Báo cáo PDF:** *[Cập nhật link Google Drive báo cáo của nhóm tại đây]*
-
----
-
-## 10. Results — Kết quả thực nghiệm
+## 8. Results — Kết quả thực nghiệm
 
 ### Hiệu năng mô hình & Kiểm thử 10 phút trên 100% Full CPU
 
@@ -180,7 +154,7 @@ Báo cáo cuối kỳ (≤ 10 trang, chuẩn mẫu HCMUTE) được nhóm nộp 
 
 ---
 
-## 11. Project Structure — Cấu trúc thư mục
+## 9. Project Structure — Cấu trúc thư mục
 
 ```text
 Badminton_Heatmap/
@@ -215,7 +189,7 @@ Badminton_Heatmap/
 
 ---
 
-## 12. Authors — Thành viên thực hiện
+## 10. Authors — Thành viên thực hiện
 
 **Trường Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh (HCMUTE)**  
 **Khoa Cơ khí — Bộ môn Cơ điện tử**  
