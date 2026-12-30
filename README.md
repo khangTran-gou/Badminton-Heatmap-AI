@@ -121,7 +121,7 @@ python app.py
 ```
 - **Thao tác trong ứng dụng:**
   1. Chọn **Mẫu nhanh 30s** có sẵn, bấm **Browse** chọn video trận cầu lông bất kỳ, hoặc chuyển tab **Link YouTube / URL** dán link trận đấu.
-  2. Chương trình tự nhận 4 góc sân (nếu gặp góc quay lạ, bấm **Chấm 4 góc sân** để chọn 4 góc trong 5 giây).
+  2. Chương trình tự nhận 4 góc sân (nếu gặp góc quay lạ, bấm **Chấm 4 góc sân** để chọn 4 góc.
   3. Bật/tắt công tắc **Ghi lại video quá trình chạy (.mp4)** rồi bấm **BẮT ĐẦU PHÂN TÍCH (FULL CPU)**.
   4. Kết quả ảnh **Heatmap 300 DPI (`.png`)** và video (`.mp4`) tự động lưu trong thư mục `results/app_exports/`.
 
